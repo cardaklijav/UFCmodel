@@ -70,7 +70,7 @@ UFCmodel/
 
 ## Data sources
 
-- **Kaggle UFC dataset** (`ufc-master.csv`): [add the dataset name, author and link here], used under the dataset's license.
+- **Kaggle UFC dataset** (`ufc-master.csv`): (https://www.kaggle.com/datasets/valihameed/ufc-stats/data) created by Vali Hameed, used under the dataset's license.
 - **Self-scraped dataset**: collected from ufcstats.com with the `ufc_stats` repository. About 11,200 fights, 36 columns.
 
 ## Data preparation
