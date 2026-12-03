@@ -1,0 +1,134 @@
+R-red corner
+B-blue corner
+
+R_fighter - naziv borca u crvenom uglu
+B_fighter - naziv borca u plavom uglu
+R_odds - americke kvote za borca u crvenom uglu
+B_odds - americke kvote za borca u plavom uglu
+R_ev - Profit on a 100 unit winning bet on Red - vidi sta je tacno
+B-ev - Profit on a 100 unit winning bet on Blue
+date - datum
+location - lokacija meca
+country - zemlja gde se radi mec(99% USA)
+winner - kategoricka (Red, Blue)
+title_bout - boolean - da li je bila borba za titulu
+weight_class - kategorija (isto kategoricka s obzirom da postoji limitiran skup kategorija)
+gender - kategoricka promenljiva(Male Female)
+no_of_rounds - ukupan broj rundi u mecu (ili 3 ili 5)
+
+promenljive koje se odnose na borca u plavom uglu:
+
+B_current_lose_streak - koliko meceva zaredom ima izgubljenih 
+B_current_win_streak - koliko meceva zaredom ima pobedjenih 
+B_draw - koliko puta je imao neresen mec 
+B_avg_SIG_STR_landed - prosecan broj significant udaraca koje je postigao 
+B_avg_SIG_STR_pct - procentualan broj significant udaraca 
+B_avg_SUB_ATT - average submission attempts borca u plavom uglu
+B_avg_TD_landed - average takedowns landed
+B_avg_TD_pct - percentage of average takedowns
+B_longest_win_streak
+B_losses - total num of losses
+B_total_rounds_fought
+B_total_title_bouts
+B_win_by_Decision_Majority - majority decision win 
+B_win_by_Decision_Split - split decision win 
+B_win_by_Decision_Unanimous - unanimous decision win
+B_win_by_KO/TKO - knockout win 
+B_win_by_Submission - submission win 
+B_win_by_TKO_Doctor_Stoppage - win by doctor stoppage 
+B_wins - total wins
+B_Stance - fighter stance (kategoricka promenljiva {Orthodox, Southpaw, Switch})
+B_Height_cms
+B_Reach_cms
+B_Weight_lbs
+B_age
+b_dec_odds
+b_sub_odds
+b_ko_odds
+
+sve ove promenljive se primenjuju i za borca u crvenom uglu 
+
+R_current_lose_streak
+R_current_win_streak
+R_draw
+R_avg_SIG_STR_landed
+R_avg_SIG_STR_pct
+R_avg_SUB_ATT
+R_avg_TD_landed
+R_avg_TD_pct
+R_longest_win_streak
+R_losses
+R_total_rounds_fought
+R_total_title_bouts
+R_win_by_Decision_Majority
+R_win_by_Decision_Split
+R_win_by_Decision_Unanimous
+R_win_by_KO/TKO
+R_win_by_Submission
+R_win_by_TKO_Doctor_Stoppage
+R_wins
+R_Stance
+R_Height_cms
+R_Reach_cms
+R_Weight_lbs
+R_age
+r_dec_odds
+r_sub_odds
+r_ko_odds
+
+promenljive koje predstavljaju odnos izmedju dva borca:
+
+lose_streak_dif
+win_streak_dif
+longest_win_streak_dif
+win_dif
+loss_dif
+total_round_dif
+total_title_bout_dif
+ko_dif
+sub_dif
+height_dif
+reach_dif
+age_dif
+sig_str_dif
+avg_sub_att_dif
+avg_td_dif
+better_rank - kategoricka (red, blue)
+finish - tip zavrsnice
+finish_details
+finish_round
+finish_round_time
+total_fight_time_secs
+
+promenljive koje ne znam gde da svrstam
+
+empty_arena - verovatno true samo u doba korone, ostalo false
+B_match_weightclass_rank
+R_match_weightclass_rank
+R_Women's Flyweight_rank
+R_Women's Featherweight_rank
+R_Women's Strawweight_rank
+R_Women's Bantamweight_rank
+R_Heavyweight_rank
+R_Light Heavyweight_rank
+R_Middleweight_rank
+R_Welterweight_rank
+R_Lightweight_rank
+R_Featherweight_rank
+R_Bantamweight_rank
+R_Flyweight_rank
+R_Pound-for-Pound_rank
+B_Women's Flyweight_rank
+B_Women's Featherweight_rank
+B_Women's Strawweight_rank
+B_Women's Bantamweight_rank
+B_Heavyweight_rank
+B_Light Heavyweight_rank
+B_Middleweight_rank
+B_Welterweight_rank
+B_Lightweight_rank
+B_Featherweight_rank
+B_Bantamweight_rank
+B_Flyweight_rank
+B_Pound-for-Pound_rank
+

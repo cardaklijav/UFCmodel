@@ -1,0 +1,8 @@
+{
+  "n_estimators": 500,
+  "min_samples_split": 15,
+  "min_samples_leaf": 8,
+  "max_features": "sqrt",
+  "max_depth": 20,
+  "class_weight": "balanced_subsample"
+}
