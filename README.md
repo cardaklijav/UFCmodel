@@ -119,6 +119,7 @@ Details and code: `model_training/modelTesting.ipynb`.
 - "Debut" means the first fight in this dataset, not necessarily the first professional fight.
 - The two models use different datasets, splits and tuning metrics, so they are not directly comparable.
 - Pickled models depend on the scikit-learn and XGBoost versions in `requirements.txt`.
+- Pickled datasets should be written with the pandas version in `requirements.txt`. A `.pkl` written with pandas 3 cannot be read with pandas 2.
 
 ## Reproducing
 
